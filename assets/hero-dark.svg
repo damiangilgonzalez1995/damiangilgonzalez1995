@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-label="Damián Gil González — AI Tech Lead at Universidad Europea. I build the harness around the model: method, memory and guardrails for AI agents.">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="18%" r="60%">
+      <stop offset="0" stop-color="#63d68a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#63d68a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="400" rx="16"/></clipPath>
+    <clipPath id="typed"><rect x="537.2" y="108" height="24" width="376.5"/></clipPath>
+  </defs>
+  <style>
+    @keyframes type{to{transform:translateX(364.5px)}}
+    @keyframes show{to{opacity:1}}
+    @keyframes hide{to{opacity:0}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes pulse{50%{opacity:.35}}
+    @keyframes breathe{50%{opacity:1}}
+    .cover,.caret{animation:type 2.25s steps(45,end) 0.8s forwards}
+    .caret{animation:type 2.25s steps(45,end) 0.8s forwards,hide .01s linear 3.35s forwards}
+    .line{opacity:0;animation:show .25s ease-out forwards}
+    .l0{animation-delay:3.55s}.l1{animation-delay:4.0s}.l2{animation-delay:4.45s}.l3{animation-delay:4.9s}.ready{animation-delay:5.55s}
+    .blink{animation:blink 1.1s steps(1,end) infinite}
+    .pulse{animation:pulse 2.2s ease-in-out infinite}
+    .glow{opacity:.75;animation:breathe 7s ease-in-out infinite}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="400" fill="#0d1117"/>
+    <rect width="1000" height="400" fill="url(#grid)"/>
+    <rect class="glow" width="1000" height="400" fill="url(#glow)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="399" rx="16" fill="none" stroke="#30363d"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+    <circle class="pulse" cx="54" cy="71" r="4.5" fill="#63d68a"/>
+    <text x="68" y="76" font-size="13" font-weight="600" letter-spacing="1.6" fill="#63d68a">AI TECH LEAD · UNIVERSIDAD EUROPEA</text>
+    <text x="46" y="150" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#e6edf3">Damián Gil</text>
+    <text x="46" y="212" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#e6edf3">González</text>
+    <text x="48" y="258" font-size="17" fill="#8b949e">I build the harness around the model:</text>
+    <text x="48" y="284" font-size="17" fill="#e6edf3" font-weight="600">method, memory and guardrails for AI agents.</text>
+    <rect x="48" y="318" width="121" height="28" rx="14" fill="#21262d" stroke="#30363d"/>
+    <text x="108.5" y="336.5" text-anchor="middle" font-size="12" fill="#8b949e">agent harnesses</text>
+    <rect x="179" y="318" width="147" height="28" rx="14" fill="#21262d" stroke="#30363d"/>
+    <text x="252.5" y="336.5" text-anchor="middle" font-size="12" fill="#8b949e">multi-agent systems</text>
+    <rect x="336" y="318" width="141" height="28" rx="14" fill="#21262d" stroke="#30363d"/>
+    <text x="406.5" y="336.5" text-anchor="middle" font-size="12" fill="#8b949e">LLMs in production</text>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5">
+    <rect x="500" y="56" width="452" height="288" rx="12" fill="#161b22" stroke="#30363d"/>
+    <path d="M500 92V68a12 12 0 0 1 12 -12H940a12 12 0 0 1 12 12V92Z" fill="#1c2128"/>
+    <line x1="500" y1="92" x2="952" y2="92" stroke="#30363d"/>
+    <circle cx="520" cy="74" r="5.5" fill="#ff5f57"/>
+    <circle cx="538" cy="74" r="5.5" fill="#febc2e"/>
+    <circle cx="556" cy="74" r="5.5" fill="#28c840"/>
+    <text x="726.0" y="78.5" text-anchor="middle" font-size="12" fill="#8b949e">harness — zsh</text>
+
+    <text x="522" y="124" fill="#63d68a" font-weight="700">$</text>
+    <text x="538.2" y="124" fill="#e6edf3" textLength="364.5" lengthAdjust="spacing">npx @damiangilgonzalez/harness@latest onboard</text>
+    <g clip-path="url(#typed)"><rect class="cover" x="537.2" y="108" width="376.5" height="24" fill="#161b22"/></g>
+    <rect class="caret" x="538.2" y="112" width="8" height="16" fill="#e6edf3"/>
+    <g class="line l0">
+      <text x="522" y="157" fill="#63d68a">✓</text>
+      <text x="542" y="157" fill="#e6edf3" font-weight="600">method</text>
+      <text x="610" y="157" fill="#8b949e">grill → spec → tickets → PR</text>
+    </g>
+    <g class="line l1">
+      <text x="522" y="184" fill="#63d68a">✓</text>
+      <text x="542" y="184" fill="#e6edf3" font-weight="600">memory</text>
+      <text x="610" y="184" fill="#8b949e">4 levels, survives sessions</text>
+    </g>
+    <g class="line l2">
+      <text x="522" y="211" fill="#63d68a">✓</text>
+      <text x="542" y="211" fill="#e6edf3" font-weight="600">guards</text>
+      <text x="610" y="211" fill="#8b949e">blocks what breaks your repo</text>
+    </g>
+    <g class="line l3">
+      <text x="522" y="238" fill="#63d68a">✓</text>
+      <text x="542" y="238" fill="#e6edf3" font-weight="600">skills</text>
+      <text x="610" y="238" fill="#8b949e">294, loaded on demand</text>
+    </g>
+
+    <g class="line ready">
+      <text x="522" y="277" fill="#e3b341" font-weight="700">▸ agent ready</text>
+      <rect class="blink" x="633.3" y="265" width="8" height="16" fill="#e6edf3"/>
+    </g>
+  </g>
+</svg>
