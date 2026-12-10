@@ -28,41 +28,17 @@ I design and ship AI systems that hold up outside the demo: multi-agent architec
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/damiangilgonzalez1995/rsc-harness"><img src="assets/mascot/saludo.webp" height="130" alt="The harness agent, an orange box wearing a leather harness, waving"></a>
+<a href="https://github.com/damiangilgonzalez1995/rsc-harness"><img src="assets/harness-agent.webp" height="130" alt="The harness agent: an orange box wearing a leather harness"></a>
 
 ### [harness](https://github.com/damiangilgonzalez1995/rsc-harness)
 
-Method, memory and guards for coding agents, installed with one command. Spec first, test first, and a PR with evidence at the end. My evolved fork of [ericrisco/rsc-harness](https://github.com/ericrisco/rsc-harness).
+Method, memory and guards for coding agents, installed with one command. Spec first, test first, and a PR with evidence at the end.
 
 [![npm](https://img.shields.io/npm/v/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=npm)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
 [![downloads](https://img.shields.io/npm/dm/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=downloads)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
 [![stars](https://img.shields.io/github/stars/damiangilgonzalez1995/rsc-harness?style=flat-square&color=63d68a&labelColor=12161c&label=stars)](https://github.com/damiangilgonzalez1995/rsc-harness/stargazers)
 
 `Claude Code` `Skills` `Hooks` `Spec-driven development`
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/damiangilgonzalez1995/claude-harness"><img src="assets/mascot/asustada.webp" height="130" alt="The harness agent slamming on the brakes, arms up"></a>
-
-### [claude-harness](https://github.com/damiangilgonzalez1995/claude-harness)
-
-My first harness: five hooks and twelve process skills for Claude Code. One contributes context, one blocks destructive commands, one writes down what must not be lost.
-
-`Claude Code` `Hooks` `Skills` `Node.js`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/damiangilgonzalez1995/real-time-comunidad"><img src="assets/mascot/contenta.webp" height="130" alt="The harness agent jumping with its arms up"></a>
-
-### [real-time-comunidad](https://github.com/damiangilgonzalez1995/real-time-comunidad)
-
-Real-time voice agents from the ground up, class by class: audio capture, voice activity detection and the full STT → LLM → TTS streaming pipeline. Built for my community.
-
-`FastRTC` `VAD` `STT` `TTS` `Gradio`
 
 </td>
 <td width="50%" valign="top">
@@ -85,20 +61,27 @@ A cookbook of templates so coding agents **don't invent a project's structure**.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/damiangilgonzalez1995/finetuning-mastering"><img src="assets/mascot/pensando.webp" height="130" alt="The harness agent thinking, hand on chin"></a>
+### ⚡ [real-time-comunidad](https://github.com/damiangilgonzalez1995/real-time-comunidad)
 
-### [finetuning-mastering](https://github.com/damiangilgonzalez1995/finetuning-mastering)
+Real-time voice agents from the ground up: audio capture, voice activity detection and the full STT → LLM → TTS streaming pipeline.
+
+`FastRTC` `VAD` `STT` `TTS` `Gradio`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 [finetuning-mastering](https://github.com/damiangilgonzalez1995/finetuning-mastering)
 
 Hands-on fine-tuning labs on small language models, run as Hugging Face Jobs: continued pretraining, full fine-tuning and QLoRA with KTO preference optimization.
 
 `Unsloth` `Transformers` `TRL` `QLoRA` `KTO`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-<a href="https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags"><img src="assets/mascot/libreta.webp" height="130" alt="The harness agent taking notes in a notebook"></a>
-
-### [AdvancedRetrievalRags](https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags)
+### 🔍 [AdvancedRetrievalRags](https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags)
 
 RAG retrieval strategies beyond the naive baseline: query decomposition, reranking, hybrid search and more.
 
