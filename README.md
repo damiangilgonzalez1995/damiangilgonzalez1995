@@ -3,13 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Damián Gil González — AI Tech Lead at Universidad Europea. I build the harness around the model: method, memory and guardrails for AI agents.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Damián Gil González — AI Tech Lead at Universidad Europea. I design and ship AI systems that hold up in production, and I teach others to do it.">
 </picture>
 
 <br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damiangilgonzalez)
-[![harness on npm](https://img.shields.io/badge/harness_on_npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
 [![IA LAB Community](https://img.shields.io/badge/IA_LAB_Community-1a7f37?style=for-the-badge&logoColor=white)](https://www.skool.com/ia-lab-8166/about)
 [![Portfolio](https://img.shields.io/badge/Portfolio-21262d?style=for-the-badge&logoColor=white)](https://generative-ai-portfolio-q5wjy0q.gamma.site/)
 
@@ -19,77 +18,7 @@
 
 **AI Tech Lead at [Universidad Europea](https://universidadeuropea.com/).** Physicist turned AI engineer.
 
-The model is the brain; everything around it decides whether an agent ships or breaks your repo. That "everything around it" is what I build: **agent harnesses**, multi-agent systems, RAG pipelines and LLM products that run in real enterprise environments.
-
-- 🦾 Building **[harness](https://github.com/damiangilgonzalez1995/rsc-harness)**: method, memory and guards for coding agents, in one command
-- 🍝 Writing **[CopyPasta-Kitchen](https://github.com/damiangilgonzalez1995/CopyPasta-Kitchen)**: proven templates so agents stop inventing project structure
-- 🎓 Teaching AI in master's programs and in my community, [IA LAB](https://www.skool.com/ia-lab-8166/about)
-
----
-
-## 🦾 Flagship · harness
-
-<a href="https://github.com/damiangilgonzalez1995/rsc-harness">
-  <img src="https://raw.githubusercontent.com/damiangilgonzalez1995/rsc-harness/main/docs/img/readme/readme-00-portada.png" width="100%" alt="harness: an agent inside a five-strap harness (memory, tools, knowledge, rules and method)">
-</a>
-
-<div align="center">
-
-[![npm version](https://img.shields.io/npm/v/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=npm)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
-[![npm downloads](https://img.shields.io/npm/dm/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=downloads)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
-[![GitHub stars](https://img.shields.io/github/stars/damiangilgonzalez1995/rsc-harness?style=flat-square&color=63d68a&labelColor=12161c&label=stars)](https://github.com/damiangilgonzalez1995/rsc-harness/stargazers)
-![Claude Code](https://img.shields.io/badge/built_for-Claude_Code-63d68a?style=flat-square&labelColor=12161c)
-
-</div>
-
-**You decide what to build. harness builds the harness around your agent.** Same model, different result: instead of bolting on rules, skills and hooks one by one until you get a Frankenstein, you install a working method in one command.
-
-```bash
-npx @damiangilgonzalez/harness@latest onboard
-```
-
-Four questions, an exact plan, and nothing is written until you accept it.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg">
-  <img src="assets/pipeline-dark.svg" width="100%" alt="The harness chain: grill, spec, tickets, implement, review, PR">
-</picture>
-
-<table>
-<tr>
-<td width="25%" valign="top">
-
-**🧭 Method**
-
-Spec first, test first. The chain scales with the size of the task, from a one-line fix to a multi-session build with parallel subagents.
-
-</td>
-<td width="25%" valign="top">
-
-**🧠 Memory**
-
-Four levels: project wiki, session journal, approved lessons and Claude Code's own memory. The agent stops starting from zero.
-
-</td>
-<td width="25%" valign="top">
-
-**🛡️ Guards**
-
-Hooks that block what breaks your repo, plus a security baseline inside spec and code review.
-
-</td>
-<td width="25%" valign="top">
-
-**🧩 294 skills**
-
-Start with a minimal profile. The rest loads on demand, when the task actually calls for it.
-
-</td>
-</tr>
-</table>
-
-<sub>harness is my evolved fork of <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a>, published on npm as <code>@damiangilgonzalez/harness</code>. Before it came <a href="https://github.com/damiangilgonzalez1995/claude-harness">claude-harness</a>, my first set of hooks for Claude Code.</sub>
+I design and ship AI systems that hold up outside the demo: multi-agent architectures, RAG pipelines, fine-tuned models and real-time voice agents, deployed in real enterprise environments. I also teach all of it, in master's programs and in my community, [IA LAB](https://www.skool.com/ia-lab-8166/about).
 
 ---
 
@@ -99,38 +28,77 @@ Start with a minimal profile. The rest loads on demand, when the task actually c
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/damiangilgonzalez1995/CopyPasta-Kitchen">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiangilgonzalez1995/CopyPasta-Kitchen/inicio-analisis/docs/img/logo/logo-lockup-dark.png">
-  <img src="https://raw.githubusercontent.com/damiangilgonzalez1995/CopyPasta-Kitchen/inicio-analisis/docs/img/logo/logo-lockup-light.png" width="300" alt="CopyPasta Kitchen">
-</picture>
-</a>
+<a href="https://github.com/damiangilgonzalez1995/rsc-harness"><img src="assets/mascot/saludo.webp" height="130" alt="The harness agent, an orange box wearing a leather harness, waving"></a>
 
-### [CopyPasta-Kitchen](https://github.com/damiangilgonzalez1995/CopyPasta-Kitchen)
+### [harness](https://github.com/damiangilgonzalez1995/rsc-harness)
 
-A cookbook of templates so coding agents **don't invent a project's structure**: they load only the recipe they need. 18 recipes extracted from real production projects, from a FastAPI base to a streaming agent chat, RAG, auth, rate limits and observability.
+Method, memory and guards for coding agents, installed with one command. Spec first, test first, and a PR with evidence at the end. My evolved fork of [ericrisco/rsc-harness](https://github.com/ericrisco/rsc-harness).
 
-`FastAPI` `LangGraph` `LangChain` `React` `Strategy + Factory` `Pydantic`
+[![npm](https://img.shields.io/npm/v/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=npm)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
+[![downloads](https://img.shields.io/npm/dm/@damiangilgonzalez/harness?style=flat-square&color=63d68a&labelColor=12161c&label=downloads)](https://www.npmjs.com/package/@damiangilgonzalez/harness)
+[![stars](https://img.shields.io/github/stars/damiangilgonzalez1995/rsc-harness?style=flat-square&color=63d68a&labelColor=12161c&label=stars)](https://github.com/damiangilgonzalez1995/rsc-harness/stargazers)
+
+`Claude Code` `Skills` `Hooks` `Spec-driven development`
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/damiangilgonzalez1995/finetuning-mastering">
-<img src="https://img.shields.io/badge/Qwen3-full_finetuning_·_QLoRA_·_KTO-e3b341?style=for-the-badge&labelColor=12161c" alt="Qwen3 fine-tuning: full fine-tuning, QLoRA, KTO">
-</a>
+<a href="https://github.com/damiangilgonzalez1995/claude-harness"><img src="assets/mascot/asustada.webp" height="130" alt="The harness agent slamming on the brakes, arms up"></a>
 
-### [finetuning-mastering](https://github.com/damiangilgonzalez1995/finetuning-mastering)
+### [claude-harness](https://github.com/damiangilgonzalez1995/claude-harness)
 
-Hands-on fine-tuning labs on small language models, run as Hugging Face Jobs: continued pretraining for domain adaptation, full fine-tuning for instruction following, and QLoRA with KTO preference optimization.
+My first harness: five hooks and twelve process skills for Claude Code. One contributes context, one blocks destructive commands, one writes down what must not be lost.
 
-`Unsloth` `Transformers` `TRL` `QLoRA` `KTO` `HF Jobs` `Comet`
+`Claude Code` `Hooks` `Skills` `Node.js`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔍 [AdvancedRetrievalRags](https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags)
+<a href="https://github.com/damiangilgonzalez1995/real-time-comunidad"><img src="assets/mascot/contenta.webp" height="130" alt="The harness agent jumping with its arms up"></a>
+
+### [real-time-comunidad](https://github.com/damiangilgonzalez1995/real-time-comunidad)
+
+Real-time voice agents from the ground up, class by class: audio capture, voice activity detection and the full STT → LLM → TTS streaming pipeline. Built for my community.
+
+`FastRTC` `VAD` `STT` `TTS` `Gradio`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/damiangilgonzalez1995/CopyPasta-Kitchen">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiangilgonzalez1995/CopyPasta-Kitchen/inicio-analisis/docs/img/logo/logo-lockup-dark.png">
+  <img src="https://raw.githubusercontent.com/damiangilgonzalez1995/CopyPasta-Kitchen/inicio-analisis/docs/img/logo/logo-lockup-light.png" height="130" alt="CopyPasta Kitchen">
+</picture>
+</a>
+
+### [CopyPasta-Kitchen](https://github.com/damiangilgonzalez1995/CopyPasta-Kitchen)
+
+A cookbook of templates so coding agents **don't invent a project's structure**. 18 recipes extracted from real production projects: FastAPI base, streaming agent chat, RAG, auth, rate limits, observability.
+
+`FastAPI` `LangGraph` `LangChain` `React` `Pydantic`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/damiangilgonzalez1995/finetuning-mastering"><img src="assets/mascot/pensando.webp" height="130" alt="The harness agent thinking, hand on chin"></a>
+
+### [finetuning-mastering](https://github.com/damiangilgonzalez1995/finetuning-mastering)
+
+Hands-on fine-tuning labs on small language models, run as Hugging Face Jobs: continued pretraining, full fine-tuning and QLoRA with KTO preference optimization.
+
+`Unsloth` `Transformers` `TRL` `QLoRA` `KTO`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags"><img src="assets/mascot/libreta.webp" height="130" alt="The harness agent taking notes in a notebook"></a>
+
+### [AdvancedRetrievalRags](https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags)
 
 RAG retrieval strategies beyond the naive baseline: query decomposition, reranking, hybrid search and more.
 
@@ -138,15 +106,6 @@ RAG retrieval strategies beyond the naive baseline: query decomposition, reranki
 [![forks](https://img.shields.io/github/forks/damiangilgonzalez1995/AdvancedRetrievalRags?style=flat-square&color=63d68a&labelColor=12161c&label=forks)](https://github.com/damiangilgonzalez1995/AdvancedRetrievalRags/forks)
 
 `RAG` `LangChain` `Qdrant` `Pinecone`
-
-</td>
-<td width="50%" valign="top">
-
-### 🪝 [claude-harness](https://github.com/damiangilgonzalez1995/claude-harness)
-
-My first harness: five hooks and twelve process skills for Claude Code. One contributes context, one blocks destructive commands, one writes down what must not be lost.
-
-`Claude Code` `Hooks` `Skills` `Node.js`
 
 </td>
 </tr>
@@ -158,7 +117,6 @@ My first harness: five hooks and twelve process skills for Claude Code. One cont
 
 | Project | What it is |
 |---|---|
-| [real-time-comunidad](https://github.com/damiangilgonzalez1995/real-time-comunidad) | Full STT → LLM → TTS streaming pipeline for real-time voice agents, built for my community |
 | [finetunning-library](https://github.com/damiangilgonzalez1995/finetunning-library) | Theory and code for LLM fine-tuning with PEFT, LoRA and QLoRA |
 | [agent-factory-helper](https://github.com/damiangilgonzalez1995/agent-factory-helper) | Architectural scaffolding for complex multi-agent networks |
 | [Clustering-with-LLM](https://github.com/damiangilgonzalez1995/Clustering-with-LLM) | Customer segmentation with LLMs, explained in plain language |
@@ -177,7 +135,7 @@ My first harness: five hooks and twelve process skills for Claude Code. One cont
 
 | Area | Tools |
 |---|---|
-| **Agents & harnesses** | Claude Code · MCP · LangGraph · LangChain · LangSmith · LlamaIndex |
+| **Agents** | Claude Code · MCP · LangGraph · LangChain · LangSmith · LlamaIndex |
 | **RAG & vector DBs** | Qdrant · Pinecone · ChromaDB · Elasticsearch · Azure AI Search · Ragas |
 | **Fine-tuning** | Unsloth · PEFT · LoRA / QLoRA · Transformers · TRL · Axolotl |
 | **Cloud & infra** | Azure AI Foundry · Azure OpenAI · GCP · Databricks · Docker · Kubernetes · FastAPI |
